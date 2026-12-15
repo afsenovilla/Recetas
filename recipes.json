@@ -435,10 +435,6 @@
       {
         "amount": "—",
         "name": "tiras finas de piel de naranja confitada"
-      },
-      {
-        "amount": "—",
-        "name": "polvo de fresa deshidratada (opcional, tras el horneado)"
       }
     ],
     "steps": [
@@ -454,7 +450,7 @@
       "Punto de cocción: a mitad de horneado controla la temperatura interior con un termómetro sonda y retira el roscón en cuanto llegue a 93 °C, para una miga tierna y jugosa.",
       "Deja enfriar y reposar al menos 2 horas sobre una rejilla antes de cortarlo, para que la miga se asiente."
     ],
-    "tips": "Temperatura de fermentación óptima: 26-28 °C (máx. 30 °C). COLOR MÁS VIVO: añade el pistacho molido (y un toque de fresa deshidratada en polvo) justo al sacar el roscón del horno, en lugar de antes, y conservarán un color mucho más brillante. Si usas levadura seca en vez de fresca, son 5 g en lugar de 15 g. Para el prefermento, mejor harina de fuerza (alto W y proteína)."
+    "tips": "Temperatura de fermentación óptima: 26-28 °C (máx. 30 °C). COLOR MÁS VIVO: añade el pistacho molido justo al sacar el roscón del horno, en lugar de antes, y conservarán un color mucho más brillante. Si usas levadura seca en vez de fresca, son 5 g en lugar de 15 g. Para el prefermento, mejor harina de fuerza (alto W y proteína)."
   },
   {
     "id": 6,
