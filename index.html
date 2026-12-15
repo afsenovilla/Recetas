@@ -395,6 +395,7 @@ async function boot() {
   rebuildChips();
   buildDietFilters();
   renderCards();
+  openFromHash();
 }
 
 // persist() ahora solo guarda el overlay del usuario
@@ -653,6 +654,7 @@ function openDetail(id) {
     ${sourceHTML}
     <div class="detail-actions">
       <button class="btn-edit" id="btn-edit-${id}" type="button">✏️ Editar receta</button>
+      <button class="btn-translate" id="btn-share-${id}" type="button" title="Compartir enlace">🔗</button>
       <button class="btn-translate" id="btn-translate-${id}" type="button" title="Traducir al inglés">🇬🇧</button>
       <button class="btn-delete" id="btn-delete-${id}" type="button">🗑</button>
     </div>`;
@@ -676,13 +678,63 @@ function openDetail(id) {
   });
 
   document.getElementById(`btn-edit-${id}`).addEventListener('click', () => editRecipe(id));
+  document.getElementById(`btn-share-${id}`).addEventListener('click', () => shareRecipe(id));
   document.getElementById(`btn-translate-${id}`).addEventListener('click', () => translateDetail(id));
   document.getElementById(`btn-delete-${id}`).addEventListener('click', () => askDelete(id));
   const cookBtn = document.getElementById(`btn-cook-${id}`);
   if (cookBtn) cookBtn.addEventListener('click', () => openCookMode(id));
 
   openSheet('detail-sheet');
+  setRecipeHash(r);
 }
+
+/* ── ENLACES POR RECETA (#/slug) ────────────────────────────
+   Cada receta tiene su URL: .../Recetas/#/roscon-de-reyes-esponjoso
+   Al abrir una receta se actualiza el hash; al cargar la página
+   (o cambiar el hash) se abre la receta que corresponda.
+─────────────────────────────────────────────────────────────── */
+function slugify(str) {
+  return String(str).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+function recipeSlug(r) {
+  const base = slugify(r.name) || String(r.id);
+  const dup = recipes.some(o => o.id !== r.id && slugify(o.name) === base);
+  return dup ? `${base}-${r.id}` : base;
+}
+function recipeUrl(r) {
+  return location.origin + location.pathname + '#/' + recipeSlug(r);
+}
+function setRecipeHash(r) {
+  const h = '#/' + recipeSlug(r);
+  if (location.hash !== h) history.replaceState(null, '', location.pathname + location.search + h);
+}
+function clearRecipeHash() {
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+}
+function openFromHash() {
+  const m = location.hash.match(/^#\/(.+)$/);
+  if (!m) return;
+  const slug = decodeURIComponent(m[1]);
+  const r = recipes.find(x => recipeSlug(x) === slug) || recipes.find(x => String(x.id) === slug);
+  if (r) openDetail(r.id);
+  else showToast('No encuentro esa receta');
+}
+async function shareRecipe(id) {
+  const r = recipes.find(x => x.id === id);
+  if (!r) return;
+  const url = recipeUrl(r);
+  if (navigator.share) {
+    try { await navigator.share({ title: r.name, url }); return; }
+    catch(e) { if (e && e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); showToast('Enlace copiado'); }
+  catch(e) { prompt('Copia el enlace:', url); }
+}
+window.addEventListener('hashchange', () => {
+  if (location.hash.startsWith('#/')) openFromHash();
+  else closeDetailOnly();
+});
 
 /* ── COOK MODE (paso a paso a pantalla completa) ────────── */
 let cookSteps = [];
@@ -1371,12 +1423,14 @@ function openSheet(id) {
 }
 
 function closeDetailOnly() {
+  clearRecipeHash();
   document.getElementById('overlay').classList.remove('open');
   document.getElementById('detail-sheet').classList.remove('open');
   document.body.style.overflow = '';
 }
 
 function closeAll() {
+  clearRecipeHash();
   document.getElementById('overlay').classList.remove('open');
   document.getElementById('detail-sheet').classList.remove('open');
   document.getElementById('form-sheet').classList.remove('open');
