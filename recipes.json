@@ -318,116 +318,144 @@
   },
   {
     "id": 5,
-    "name": "Roscón de Reyes",
+    "name": "Roscón de Reyes esponjoso",
     "category": "Bollería",
-    "description": "Roscón artesano y esponjoso, con prefermento, aromatizado con agua de azahar, ralladura de limón y vainilla. Receta del curso de Esther Sánchez (Chocolatísimo).",
+    "description": "Roscón esponjoso con prefermento de la noche anterior y emulsión aromática de mantequilla con cítricos y vainilla. Receta de opelouro (YouTube).",
     "emoji": "👑",
     "color": "#f0c878",
     "accent": "#c97e1a",
-    "prepTime": "1 h",
-    "cookTime": "30 min",
-    "totalTime": "8-9 h (mismo día)",
-    "servings": "1 grande / 2 medianos",
+    "prepTime": "1 h 30 min (activo)",
+    "cookTime": "25-30 min",
+    "totalTime": "2 días (prefermento la noche anterior + ~6 h)",
+    "servings": "1 roscón",
     "difficulty": "Difícil",
     "diet": "vegetariano",
-    "sourceUrl": "",
+    "sourceUrl": "http://www.youtube.com/watch?v=8q028YWUh00",
     "tags": [
       "roscón",
       "navidad",
       "prefermento",
-      "agua de azahar"
+      "agua de azahar",
+      "masa madre"
     ],
     "allergens": [
       "gluten",
       "lacteos",
-      "huevos"
+      "huevos",
+      "frutos_secos"
     ],
     "ingredients": [
       {
         "amount": "—",
-        "name": "PREFERMENTO:"
+        "name": "PREFERMENTO (esponja, la noche anterior):"
       },
       {
         "amount": "100 g",
-        "name": "agua tibia"
+        "name": "harina (de fuerza, con alto W y proteína)"
       },
       {
         "amount": "50 g",
-        "name": "azúcar"
+        "name": "leche"
+      },
+      {
+        "amount": "0,5 g",
+        "name": "levadura fresca (o una pizca mínima de seca)"
+      },
+      {
+        "amount": "—",
+        "name": "EMULSIÓN AROMÁTICA DE MANTEQUILLA:"
+      },
+      {
+        "amount": "70 g",
+        "name": "mantequilla"
       },
       {
         "amount": "100 g",
-        "name": "harina de fuerza"
-      },
-      {
-        "amount": "7 g",
-        "name": "levadura seca"
-      },
-      {
-        "amount": "—",
-        "name": "MASA:"
-      },
-      {
-        "amount": "450 g",
-        "name": "harina de fuerza"
-      },
-      {
-        "amount": "90 g",
         "name": "azúcar"
       },
       {
-        "amount": "2",
-        "name": "huevos medianos (a temperatura ambiente)"
-      },
-      {
-        "amount": "150 g",
-        "name": "leche entera templada (máx. 30 °C)"
-      },
-      {
-        "amount": "85 g",
-        "name": "mantequilla sin sal (fría)"
-      },
-      {
-        "amount": "6 g",
-        "name": "levadura seca"
-      },
-      {
-        "amount": "5 g",
-        "name": "sal fina"
-      },
-      {
-        "amount": "35 g",
-        "name": "miel"
-      },
-      {
-        "amount": "2-3 cdas",
-        "name": "agua de azahar (uso alimenticio)"
+        "amount": "1",
+        "name": "ralladura de naranja (o mandarina) y de limón"
       },
       {
         "amount": "1",
-        "name": "ralladura de limón mediano"
-      },
-      {
-        "amount": "1 cdta",
-        "name": "vainilla"
+        "name": "vaina de vainilla"
       },
       {
         "amount": "—",
-        "name": "Decoración: huevo batido, almendra laminada sin tostar, fruta escarchada, azúcar humedecida"
+        "name": "MASA FINAL:"
+      },
+      {
+        "amount": "todo",
+        "name": "el prefermento del día anterior"
+      },
+      {
+        "amount": "340 g",
+        "name": "harina de fuerza"
+      },
+      {
+        "amount": "100 g",
+        "name": "leche"
+      },
+      {
+        "amount": "2",
+        "name": "huevos"
+      },
+      {
+        "amount": "15 g",
+        "name": "levadura fresca (o 5 g de seca)"
+      },
+      {
+        "amount": "6 g",
+        "name": "sal"
+      },
+      {
+        "amount": "15 g",
+        "name": "agua de azahar"
+      },
+      {
+        "amount": "—",
+        "name": "DECORACIÓN (opcional, al gusto):"
+      },
+      {
+        "amount": "1",
+        "name": "huevo batido con una pizca de sal (para pintar)"
+      },
+      {
+        "amount": "—",
+        "name": "azúcar humedecido con unas gotas de agua de azahar o anís"
+      },
+      {
+        "amount": "—",
+        "name": "almendra laminada"
+      },
+      {
+        "amount": "—",
+        "name": "pistachos triturados (polvo de pistacho)"
+      },
+      {
+        "amount": "—",
+        "name": "tiras finas de piel de naranja confitada"
+      },
+      {
+        "amount": "—",
+        "name": "polvo de fresa deshidratada (opcional, tras el horneado)"
       }
     ],
     "steps": [
-      "Prefermento: mezcla bien el agua tibia, el azúcar, la harina de fuerza y los 7 g de levadura. Deja fermentar 2 horas a temperatura ambiente.",
-      "Agrega al prefermento el resto de ingredientes de la masa (la mantequilla fría, la levadura disuelta) y amasa 25 minutos hasta que quede lisa y elástica.",
-      "Primera fermentación en bloque: deja reposar la masa tapada a temperatura ambiente unas 3 horas (puede estirarse hasta 5 h).",
-      "Desgasifica la masa (quítale el aire) y forma una bola. Reposa 20 minutos.",
-      "Da una primera forma al roscón y reposa 10 minutos. Da una segunda forma y reposa otros 10 minutos.",
-      "Forma final del roscón sobre la bandeja. Fermenta 1 h 30 - 2 h, hasta que doble su volumen (cocina a 22-24 °C).",
-      "Pinta con huevo batido y decora con almendra laminada, fruta escarchada y azúcar humedecida con las manos.",
-      "Hornea a 180 °C, calor arriba y abajo SIN aire, con el horno precalentado 15 min. Roscón mediano: 25-30 min (pequeño 20-25, grande 35-40, individuales 18-20).",
-      "Deja enfriar mínimo 1 hora antes de rellenar o consumir."
+      "Día 1 · Prefermento: mezcla 100 g de harina, 50 g de leche y 0,5 g de levadura. Integra bien y forma una bola compacta. Déjala fermentar toda la noche a temperatura ambiente (o 24 h en la nevera).",
+      "Día 1 · Emulsión de mantequilla: bate la mantequilla con el azúcar, las ralladuras de cítricos y las semillas de la vainilla unos minutos, hasta lograr una crema untuosa. Guarda en la nevera y sácala un rato antes de usarla para que esté atemperada.",
+      "Día 2 · Mezcla base: en un bol junta la harina de fuerza, la leche, los huevos, la sal, el agua de azahar, la levadura y el prefermento troceado. Pasa a la mesa y amasa 1 minuto hasta formar una bola homogénea. Reposa 5 minutos, amasa 2 minutos y reposa otros 5.",
+      "Incorporación de la mantequilla: aplasta la masa sobre la mesa, reparte por encima la emulsión atemperada, pliega y estruja hasta integrarla del todo (la masa perderá estructura y quedará muy pegajosa; es normal). Recoge con una rasqueta y reposa 10 minutos.",
+      "Amasado por pliegues (si usas amasadora, amasa hasta que quede lisa): a mano, golpea la masa contra la mesa, estírala sin romperla y dóblala sobre sí misma en ambos sentidos durante 1-2 minutos. Reposa 10 minutos y repite el ciclo unas 5 veces, hasta tener una masa lisa, suave y elástica.",
+      "Primera fermentación en bloque: deja la masa en un lugar cálido (26-28 °C, p. ej. dentro del horno apagado con un cuenco de agua caliente) durante 1 hora aprox., hasta que crezca un poco.",
+      "Formado: espolvorea ligeramente con harina la mesa y la masa (cara superior hacia arriba). Mete los dedos enharinados en el centro y abre el agujero con decisión, girando la masa para que todo el perímetro tenga el mismo grosor. Pásala con cuidado a una bandeja con papel de horno y ajusta la forma.",
+      "Segunda fermentación: deja fermentar en ambiente cálido entre 2 y 3 horas, hasta que la masa esté muy aireada y mullida al tacto.",
+      "Decoración y horno: pinta suavemente con huevo batido con sal. Coloca la almendra laminada, el polvo de pistacho, el azúcar humedecido y las tiras de naranja confitada. Hornea a 180 °C.",
+      "Punto de cocción: a mitad de horneado controla la temperatura interior con un termómetro sonda y retira el roscón en cuanto llegue a 93 °C, para una miga tierna y jugosa.",
+      "Deja enfriar y reposar al menos 2 horas sobre una rejilla antes de cortarlo, para que la miga se asiente."
     ],
-    "tips": "MÉTODO 2 (comerlo al día siguiente): tras la fermentación en bloque de 3 horas, mete la masa en la nevera mínimo 10 horas (máx. 18) y retoma desde el desgasificado a la mañana siguiente. SIN LACTOSA: sustituye la leche por 150 g de agua tibia y la mantequilla por 85 g de margarina. La harina de fuerza tiene 12-14% de proteína; la de gran fuerza da aún más esponjosidad. El agua/leche templada no debe pasar de 30 °C. Si usas levadura fresca en vez de seca, multiplica x3 (7 g seca = 21 g fresca). El prefermento aguanta máx. 6 h a temperatura ambiente o 12 h en nevera."
+    "tips": "Temperatura de fermentación óptima: 26-28 °C (máx. 30 °C). VERSIÓN CON MASA MADRE: sustituye el prefermento por la misma cantidad de masa madre sólida al 50 % de hidratación; el proceso es idéntico, pero los tiempos de fermentación serán bastante más largos. COLOR MÁS VIVO: añade el pistacho molido (y un toque de fresa deshidratada en polvo) justo al sacar el roscón del horno, en lugar de antes, y conservarán un color mucho más brillante. Si usas levadura seca en vez de fresca, son 5 g en lugar de 15 g. Para el prefermento, mejor harina de fuerza (alto W y proteína)."
   },
   {
     "id": 6,
