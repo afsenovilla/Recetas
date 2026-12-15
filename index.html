@@ -601,11 +601,6 @@ function openDetail(id) {
   const inner = document.getElementById('detail-inner');
   inner.innerHTML = '';
 
-  const colorBand = document.createElement('div');
-  colorBand.className = 'detail-color-band';
-  colorBand.style.background = r.color;
-  inner.appendChild(colorBand);
-
   const emojiDiv = document.createElement('div');
   emojiDiv.className = 'detail-emoji';
   emojiDiv.textContent = r.emoji || '🍽️';
